@@ -1,0 +1,137 @@
+/* General Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2;
+}
+
+/* Home Section */
+.home-section {
+    background: linear-gradient(to right, #1d11cb, #151415);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 100vh;
+}
+
+.home-section h1 {
+    font-size: 3rem;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.home-section h1:hover {
+    transform: scale(1.1);
+    color: #ffdd57;
+}
+
+.home-section p {
+    font-size: 1.2rem;
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about-card {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 400px;
+    transition: transform 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 80px 20px;
+    max-width: 600px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    margin-bottom: 6px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.btn-hover {
+    width: 100%;
+    padding: 10px;
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-hover:hover {
+    transform: scale(1.05);
+    background-color: #5a00b8;
+}
+
+/* Error Messages */
+.error-message {
+    color: red;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Submissions List */
+.submission-list {
+    margin-top: 40px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.submission-list ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.submission-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: #fff;
+    padding: 30px 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .home-section h1 { font-size: 2rem; }
+    .about-card { max-width: 90%; }
+    .contact-section { width: 90%; padding: 40px 10px; }
+}
+/* Gender Options Styling */
+.gender-options {
+    display: flex;       /* Arrange Male/Female side by side */
+    gap: 20px;           /* Space between the options */
+    align-items: center; /* Vertically align radio circle with text */
+}
+
+.gender-options label {
+    display: flex;       /* Make label a flex container */
+    align-items: center; /* Align circle and text */
+    gap: 6px;            /* Space between radio circle and text */
+    cursor: pointer;     /* Clicking the text selects the radio */
+}
